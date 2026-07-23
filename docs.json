@@ -1,122 +1,82 @@
 {
-  "$schema": "https://mintlify.com/docs.json",
-  "theme": "mint",
-  "name": "OMSS-Docs",
-  "colors": {
-    "primary": "#16A34A",
-    "light": "#07C983",
-    "dark": "#15803D"
-  },
-  "favicon": "/favicon.svg",
-  "navigation": {
-    "tabs": [
-      {
-        "tab": "Guides",
-        "groups": [
-          {
-            "group": "Getting started",
-            "pages": [
-              "index",
-              "quickstart",
-              "development"
-            ]
-          },
-          {
-            "group": "Customization",
-            "pages": [
-              "essentials/settings",
-              "essentials/navigation"
-            ]
-          },
-          {
-            "group": "Writing content",
-            "pages": [
-              "essentials/markdown",
-              "essentials/code",
-              "essentials/images",
-              "essentials/reusable-snippets"
-            ]
-          },
-          {
-            "group": "AI tools",
-            "pages": [
-              "ai-tools/cursor",
-              "ai-tools/claude-code",
-              "ai-tools/windsurf"
-            ]
-          }
-        ]
-      },
-      {
-        "tab": "API reference",
-        "groups": [
-          {
-            "group": "API documentation",
-            "pages": [
-              "api-reference/introduction"
-            ]
-          },
-          {
-            "group": "Endpoint examples",
-            "pages": [
-              "api-reference/endpoint/get",
-              "api-reference/endpoint/create",
-              "api-reference/endpoint/delete",
-              "api-reference/endpoint/webhook"
-            ]
-          }
-        ]
-      }
-    ],
-    "global": {
-      "anchors": [
-        {
-          "anchor": "Documentation",
-          "href": "https://mintlify.com/docs",
-          "icon": "book-open-cover"
-        },
-        {
-          "anchor": "Blog",
-          "href": "https://mintlify.com/blog",
-          "icon": "newspaper"
+    "$schema": "https://mintlify.com/docs.json",
+    "theme": "aspen",
+    "name": "Open Media Streaming Specification Documentation",
+    "colors": {
+        "primary": "#284ec4",
+        "light": "#284ec4",
+        "dark": "#00a2ff"
+    },
+    "favicon": {
+        "dark": "/assets/favicon-dark.svg",
+        "light": "/assets/favicon-light.svg"
+    },
+    "styling": {
+        "codeblocks": {
+            "theme": "material-theme-darker"
         }
-      ]
+    },
+    "navigation": {
+        "$ref": "./config/navigation.json"
+    },
+    "navbar": {
+        "primary": {
+            "type": "button",
+            "label": "OMSS",
+            "href": "https://github.com/omss-spec"
+        }
+    },
+    "metadata": {
+        "timestamp": true
+    },
+    "background": {
+        "decoration": "windows",
+        "color": {
+            "dark": "#00001f",
+            "light": "#f5f5ff"
+        }
+    },
+    "integrations": {
+        "telemetry": {
+            "enabled": true
+        }
+    },
+    "icons": {
+        "library": "lucide"
+    },
+    "banner": {
+        "content": "This documentation is a WIP.",
+        "type": "critical",
+        "dismissible": false
+    },
+    "seo": {
+        "metatags": {
+            "title": "OMSS Documentation - Open Media Streaming Specification",
+            "description": "The Open Media Streaming Specification (OMSS) is a community backed standard for streaming media content over the internet.",
+            "keywords": "OMSS, media streaming, open-source, streaming protocol, video streaming, audio streaming",
+            "robots": "index, follow",
+            "og:title": "OMSS Documentation",
+            "og:type": "website",
+            "og:description": "The Open Media Streaming Specification (OMSS) is a community backed standard for streaming media content over the internet.",
+            "og:image": "/assets/logo-dark.svg",
+            "og:url": "https://omss.mintlify.site",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "OMSS Documentation",
+            "twitter:description": "Explore OMSS, the open-source media streaming specification. Fast, reliable, and easy to integrate.",
+            "twitter:image": "/assets/logo-dark.svg",
+            "theme-color": "#284ec4"
+        },
+        "indexing": "all",
+        "trailingSlash": false
+    },
+    "contextual": {
+        "options": ["chatgpt", "claude", "perplexity", "grok", "cursor", "vscode", "copy", "mcp", "devin-mcp", "assistant", "download-spec", "aistudio", "devin", "windsurf", "add-mcp"]
+    },
+    "logo": {
+        "dark": "/assets/logo-dark.svg",
+        "light": "/assets/logo-light.svg"
+    },
+    "markdown": {
+        "schema": true
     }
-  },
-  "logo": {
-    "light": "/logo/light.svg",
-    "dark": "/logo/dark.svg"
-  },
-  "navbar": {
-    "links": [
-      {
-        "label": "Support",
-        "href": "mailto:hi@mintlify.com"
-      }
-    ],
-    "primary": {
-      "type": "button",
-      "label": "Dashboard",
-      "href": "https://dashboard.mintlify.com"
-    }
-  },
-  "contextual": {
-    "options": [
-      "copy",
-      "view",
-      "chatgpt",
-      "claude",
-      "perplexity",
-      "mcp",
-      "cursor",
-      "vscode"
-    ]
-  },
-  "footer": {
-    "socials": {
-      "x": "https://x.com/mintlify",
-      "github": "https://github.com/mintlify",
-      "linkedin": "https://linkedin.com/company/mintlify"
-    }
-  }
 }

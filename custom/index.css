@@ -1,0 +1,25 @@
+.omss-gradient-text {
+    background: linear-gradient(135deg, #284ec4 0%, #5b8ef0 60%, #a5c4ff 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.omss-hero-bg {
+    background: radial-gradient(ellipse 80% 60% at 50% -10%, rgba(40, 78, 196, 0.15) 0%, transparent 70%);
+}
+
+@media (prefers-color-scheme: dark) {
+    .omss-hero-bg {
+        background: radial-gradient(ellipse 80% 60% at 50% -10%, rgba(40, 78, 196, 0.25) 0%, transparent 70%);
+    }
+}
+
+.omss-btn-primary {
+    background: linear-gradient(135deg, #284ec4 0%, #3b62d8 100%);
+}
+
+.omss-cta-card {
+    background: linear-gradient(135deg, #1a3696 0%, #284ec4 50%, #3b6bef 100%);
+    box-shadow: 0 20px 60px rgba(40, 78, 196, 0.35);
+}

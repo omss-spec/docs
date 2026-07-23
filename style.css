@@ -1,0 +1,21 @@
+.nav-logo {
+    width: auto;
+    height: 4.5rem;
+    position: relative;
+    object-fit: contain;
+}
+
+/* Navbar height automatically adjusts when #banner exists */
+header#navbar,
+#navbar > div.z-10.mx-auto.relative.max-w-8xl.px-0.lg\:px-5 > div > div {
+    height: calc(5rem + var(--banner-height, 0px));
+}
+
+::selection {
+    background: rgba(32, 96, 147, 0.315);
+    color: white;
+}
+
+#navbar:has(#banner) > div.z-10.mx-auto.relative.max-w-8xl.px-0.lg\:px-5 > div > div {
+    max-height: calc(2.9rem + var(--banner-height, 0px));
+}
