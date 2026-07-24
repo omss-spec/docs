@@ -1,21 +1,22 @@
 .nav-logo {
     width: auto;
-    height: 4.5rem;
+    height: 8rem;
     position: relative;
     object-fit: contain;
 }
 
-/* Navbar height automatically adjusts when #banner exists */
-header#navbar,
-#navbar > div.z-10.mx-auto.relative.max-w-8xl.px-0.lg\:px-5 > div > div {
-    height: calc(5rem + var(--banner-height, 0px));
+#navbar .nav-logo,
+#mobile-nav .nav-logo {
+    width: auto;
+    height: 3rem;
+    position: relative;
+    object-fit: contain;
 }
 
-::selection {
-    background: rgba(32, 96, 147, 0.315);
-    color: white;
+#footer > div > div.flex.flex-col.md\:flex-row.gap-8.justify-between {
+    align-items: center;
 }
 
-#navbar:has(#banner) > div.z-10.mx-auto.relative.max-w-8xl.px-0.lg\:px-5 > div > div {
-    max-height: calc(2.9rem + var(--banner-height, 0px));
+#content-container > div {
+    padding-left: 0;
 }

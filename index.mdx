@@ -1,7 +1,7 @@
 ---
 title: 'OMSS — Open Media Streaming Standard'
 description: 'The unified open standard powering the next generation of media streaming infrastructure.'
-mode: 'custom'
+mode: 'frame'
 ---
 
 export const FeatureCard = ({ icon, title, description }) => (
@@ -42,6 +42,8 @@ export const StatBadge = ({ value, label }) => (
             <span className="w-1.5 h-1.5 rounded-full bg-blue-500 animate-pulse" />
             OMSS v1.1 released!
         </div>
+        <img src="/assets/logo-light.svg" alt="OMSS Logo" className="block dark:hidden mx-auto h-40 mb-6" />
+        <img src="/assets/logo-dark.svg" alt="OMSS Logo" className="hidden dark:block mx-auto h-40 mb-6" />
         <h1 className="text-5xl lg:text-6xl font-bold text-zinc-900 dark:text-zinc-50 tracking-tight leading-tight">
             Developing the Future of
             <br />

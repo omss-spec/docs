@@ -1,11 +1,11 @@
 {
     "$schema": "https://mintlify.com/docs.json",
-    "theme": "aspen",
+    "theme": "almond",
     "name": "Open Media Streaming Specification Documentation",
     "colors": {
         "primary": "#284ec4",
-        "light": "#284ec4",
-        "dark": "#00a2ff"
+        "light": "#00a2ff",
+        "dark": "#3D68FF"
     },
     "favicon": {
         "dark": "/assets/favicon-dark.svg",
@@ -16,15 +16,143 @@
             "theme": "material-theme-darker"
         }
     },
+    "api": {
+        "playground": {
+            "display": "interactive",
+            "proxy": false
+        },
+        "url": "full",
+        "examples": {
+            "languages": ["javascript", "curl", "python", "php", "go", "java"],
+            "prefill": true,
+            "defaults": "all",
+            "autogenerate": true
+        },
+        "mdx": {
+            "server": "http://localhost:3000"
+        }
+    },
     "navigation": {
-        "$ref": "./config/navigation.json"
+        "products": [
+            {
+                "product": "OMSS",
+                "icon": "file-code",
+                "versions": [
+                    {
+                        "version": "v1.1",
+                        "tag": "Latest",
+                        "tabs": [
+                            {
+                                "tab": "Explanation",
+                                "icon": "lightbulb",
+                                "pages": ["spec/v1.1/explanation/index"]
+                            },
+                            {
+                                "tab": "Reference",
+                                "icon": "book-open",
+                                "openapi": "https://raw.githubusercontent.com/omss-spec/omss-spec/refs/heads/main/spec/v1.1/omss-v1.1.yml",
+                                "pages": [
+                                    {
+                                        "group": "Intro",
+                                        "icon": "sparkles",
+                                        "expanded": true,
+                                        "pages": ["spec/v1.1/ref/introduction", "spec/v1.1/ref/v1.1-spec"]
+                                    },
+                                    {
+                                        "group": "Home",
+                                        "icon": "house",
+                                        "expanded": true,
+                                        "pages": ["spec/v1.1/ref/home/root-omss-backend-information", "spec/v1.1/ref/home/versioned-root-omss-backend-information"]
+                                    },
+                                    {
+                                        "group": "Content",
+                                        "icon": "file-play",
+                                        "expanded": true,
+                                        "pages": ["spec/v1.1/ref/movies/movie-sources", "spec/v1.1/ref/tv/tv-episode-sources"]
+                                    },
+                                    {
+                                        "group": "Refresh",
+                                        "icon": "refresh-cw",
+                                        "expanded": true,
+                                        "pages": ["spec/v1.1/ref/refresh/refresh-cached-response"]
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "version": "v1.0",
+                        "tabs": [
+                            {
+                                "tab": "Reference",
+                                "icon": "book-open",
+                                "openapi": "https://raw.githubusercontent.com/omss-spec/omss-spec/refs/heads/main/spec/v1.0/omss-v1.0.yml",
+                                "pages": [
+                                    {
+                                        "group": "Intro",
+                                        "icon": "sparkles",
+                                        "expanded": true,
+                                        "pages": ["spec/v1.0/ref/introduction", "spec/v1.0/ref/v1.0-spec"]
+                                    },
+                                    {
+                                        "group": "Content",
+                                        "icon": "file-play",
+                                        "expanded": true,
+                                        "pages": ["spec/v1.0/ref/content/get-streaming-sources-for-a-movie", "spec/v1.0/ref/content/get-streaming-sources-for-a-tv-episode"]
+                                    },
+                                    {
+                                        "group": "Health",
+                                        "icon": "heart-pulse",
+                                        "expanded": true,
+                                        "pages": ["spec/v1.0/ref/health/home-endpoint", "spec/v1.0/ref/health/api-version-endpoint", "spec/v1.0/ref/health/health-status-endpoint"]
+                                    },
+                                    {
+                                        "group": "Proxy",
+                                        "icon": "waypoints",
+                                        "expanded": true,
+                                        "pages": ["spec/v1.0/ref/proxy/proxy-upstream-provider-requests"]
+                                    },
+                                    {
+                                        "group": "Refresh",
+                                        "icon": "refresh-cw",
+                                        "expanded": true,
+                                        "pages": ["spec/v1.0/ref/refresh/refresh-cached-sources"]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
     },
     "navbar": {
         "primary": {
             "type": "button",
-            "label": "OMSS",
+            "label": "GitHub Organization ➤",
             "href": "https://github.com/omss-spec"
         }
+    },
+    "footer": {
+        "socials": {
+            "github": "https://github.com/omss-spec",
+            "website": "https://omss.mintlify.site"
+        },
+        "links": [
+            {
+                "header": "GitHub Repositories",
+                "items": [
+                    {
+                        "label": "OMSS Specification",
+                        "href": "https://github.com/omss-spec/omss-spec"
+                    },
+                    {
+                        "label": "OMSS Core",
+                        "href": "https://github.com/omss-spec/core"
+                    }
+                ]
+            }
+        ]
     },
     "metadata": {
         "timestamp": true
@@ -45,8 +173,8 @@
         "library": "lucide"
     },
     "banner": {
-        "content": "This documentation is a WIP.",
-        "type": "critical",
+        "content": "Warning: This documentation is a WIP.",
+        "type": "warning",
         "dismissible": false
     },
     "seo": {
@@ -70,7 +198,7 @@
         "trailingSlash": false
     },
     "contextual": {
-        "options": ["chatgpt", "claude", "perplexity", "grok", "cursor", "vscode", "copy", "mcp", "devin-mcp", "assistant", "download-spec", "aistudio", "devin", "windsurf", "add-mcp"]
+        "options": ["download-spec", "chatgpt", "claude", "perplexity", "grok", "cursor", "vscode", "copy", "mcp", "devin-mcp", "assistant", "aistudio", "devin", "windsurf", "add-mcp"]
     },
     "logo": {
         "dark": "/assets/logo-dark.svg",
