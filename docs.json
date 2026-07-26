@@ -35,7 +35,7 @@
     "navigation": {
         "products": [
             {
-                "product": "OMSS",
+                "product": "Open Media Streaming Specification",
                 "icon": "file-code",
                 "versions": [
                     {
@@ -45,7 +45,26 @@
                             {
                                 "tab": "Explanation",
                                 "icon": "lightbulb",
-                                "pages": ["spec/v1.1/explanation/index"]
+                                "pages": [
+                                    {
+                                        "group": "Get Started",
+                                        "icon": "rocket",
+                                        "expanded": true,
+                                        "pages": ["spec/explanation/introduction", "spec/explanation/overview"]
+                                    },
+                                    {
+                                        "group": "Features",
+                                        "icon": "star",
+                                        "expanded": true,
+                                        "pages": ["spec/explanation/features"]
+                                    },
+                                    {
+                                        "group": "Contributing",
+                                        "icon": "users",
+                                        "expanded": true,
+                                        "pages": ["spec/explanation/contributing"]
+                                    }
+                                ]
                             },
                             {
                                 "tab": "Reference",
@@ -56,25 +75,25 @@
                                         "group": "Intro",
                                         "icon": "sparkles",
                                         "expanded": true,
-                                        "pages": ["spec/v1.1/ref/introduction", "spec/v1.1/ref/v1.1-spec"]
+                                        "pages": ["spec/latest/ref/introduction", "spec/latest/ref/spec"]
                                     },
                                     {
                                         "group": "Home",
                                         "icon": "house",
                                         "expanded": true,
-                                        "pages": ["spec/v1.1/ref/home/root-omss-backend-information", "spec/v1.1/ref/home/versioned-root-omss-backend-information"]
+                                        "pages": ["spec/latest/ref/home/root-omss-backend-information", "spec/latest/ref/home/versioned-root-omss-backend-information"]
                                     },
                                     {
                                         "group": "Content",
                                         "icon": "file-play",
                                         "expanded": true,
-                                        "pages": ["spec/v1.1/ref/movies/movie-sources", "spec/v1.1/ref/tv/tv-episode-sources"]
+                                        "pages": ["spec/latest/ref/movies/movie-sources", "spec/latest/ref/tv/tv-episode-sources"]
                                     },
                                     {
                                         "group": "Refresh",
                                         "icon": "refresh-cw",
                                         "expanded": true,
-                                        "pages": ["spec/v1.1/ref/refresh/refresh-cached-response"]
+                                        "pages": ["spec/latest/ref/refresh/refresh-cached-response"]
                                     }
                                 ]
                             }
@@ -92,7 +111,7 @@
                                         "group": "Intro",
                                         "icon": "sparkles",
                                         "expanded": true,
-                                        "pages": ["spec/v1.0/ref/introduction", "spec/v1.0/ref/v1.0-spec"]
+                                        "pages": ["spec/v1.0/ref/introduction", "spec/v1.0/ref/spec"]
                                     },
                                     {
                                         "group": "Content",
@@ -117,6 +136,35 @@
                                         "icon": "refresh-cw",
                                         "expanded": true,
                                         "pages": ["spec/v1.0/ref/refresh/refresh-cached-sources"]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "product": "OMSS Core",
+                "icon": "server",
+                "versions": [
+                    {
+                        "version": "v1.0",
+                        "tabs": [
+                            {
+                                "tab": "Reference",
+                                "icon": "book-open",
+                                "pages": [
+                                    {
+                                        "group": "Intro",
+                                        "icon": "sparkles",
+                                        "expanded": true,
+                                        "pages": ["core/v1.0/ref/introduction", "core/v1.0/ref/spec"]
+                                    },
+                                    {
+                                        "group": "Health",
+                                        "icon": "heart-pulse",
+                                        "expanded": true,
+                                        "pages": ["core/v1.0/ref/health/home-endpoint", "core/v1.0/ref/health/api-version-endpoint", "core/v1.0/ref/health/health-status-endpoint"]
                                     }
                                 ]
                             }

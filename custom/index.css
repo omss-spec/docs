@@ -1,5 +1,12 @@
 .omss-gradient-text {
-    background: linear-gradient(135deg, #284ec4 0%, #5b8ef0 60%, #a5c4ff 100%);
+    background: linear-gradient(135deg, #5b8ef0 0%, #284ec4 60%, #1a3696 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.dark .omss-gradient-text {
+    background: linear-gradient(135deg, #3364f5 0%, #5b8ef0 60%, #a5c4ff 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
@@ -22,4 +29,8 @@
 .omss-cta-card {
     background: linear-gradient(135deg, #1a3696 0%, #284ec4 50%, #3b6bef 100%);
     box-shadow: 0 20px 60px rgba(40, 78, 196, 0.35);
+}
+
+.h-img {
+    height: 10rem;
 }

@@ -20,3 +20,13 @@
 #content-container > div {
     padding-left: 0;
 }
+
+#navbar > div.z-10.mx-auto.relative > div > div > div > div.flex-1.flex.items-center.gap-x-4 > button > span {
+    max-width: 100%;
+}
+
+#navbar {
+    background-color: transparent;
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+}

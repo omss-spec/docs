@@ -1,70 +1,43 @@
 ---
 title: 'OMSS — Open Media Streaming Standard'
 description: 'The unified open standard powering the next generation of media streaming infrastructure.'
-mode: 'frame'
+mode: 'custom'
 ---
 
-export const FeatureCard = ({ icon, title, description }) => (
-    <div className="group flex flex-col gap-3 p-6 rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 hover:border-blue-500 dark:hover:border-blue-500 transition-all duration-200 hover:shadow-lg hover:shadow-blue-500/10">
-        <div className="text-2xl">{icon}</div>
-        <h3 className="font-semibold text-zinc-900 dark:text-zinc-50 text-base">{title}</h3>
-        <p className="text-sm text-zinc-500 dark:text-zinc-400 leading-relaxed">{description}</p>
-    </div>
-);
-
-export const NavCard = ({ title, description, href, badge }) => (
-    <a
-        href={href}
-        className="group flex flex-col gap-2 p-6 rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 hover:border-blue-500 dark:hover:border-blue-500 transition-all duration-200 hover:shadow-lg hover:shadow-blue-500/10 no-underline"
-    >
-        <div className="flex items-center justify-between">
-            <h3 className="font-semibold text-zinc-900 dark:text-zinc-50 text-base group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors">{title}</h3>
-            {badge && <span className="text-xs px-2 py-0.5 rounded-full bg-blue-100 dark:bg-blue-900/40 text-blue-700 dark:text-blue-300 font-medium">{badge}</span>}
-        </div>
-        <p className="text-sm text-zinc-500 dark:text-zinc-400 leading-relaxed">{description}</p>
-        <span className="text-blue-600 dark:text-blue-400 text-sm font-medium mt-1 group-hover:underline">Explore →</span>
-    </a>
-);
-
-export const StatBadge = ({ value, label }) => (
-    <div className="flex flex-col items-center gap-1">
-        <span className="text-3xl font-bold text-blue-600 dark:text-blue-400 tabular-nums">{value}</span>
-        <span className="text-xs text-zinc-500 dark:text-zinc-400 uppercase tracking-widest">{label}</span>
-    </div>
-);
-
-{/* ── Hero ── */}
+import { FeatureCard } from './snippets/FeatureCard.jsx';
+import { NavCard } from './snippets/NavCard.jsx';
+import { StatBadge } from './snippets/StatBadge.jsx';
 
 <div className="relative overflow-hidden">
     <div className="omss-hero-bg absolute inset-0 pointer-events-none" />
-    <div className="relative px-6 pt-20 pb-20 max-w-4xl mx-auto text-center">
+    <div className="relative px-4 sm:px-6 pt-12 sm:pt-20 pb-14 sm:pb-20 max-w-4xl mx-auto text-center">
         <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-blue-300 dark:border-blue-700 bg-blue-50 dark:bg-blue-950/40 text-blue-700 dark:text-blue-300 text-xs font-semibold uppercase tracking-widest mb-8">
             <span className="w-1.5 h-1.5 rounded-full bg-blue-500 animate-pulse" />
             OMSS v1.1 released!
         </div>
-        <img src="/assets/logo-light.svg" alt="OMSS Logo" className="block dark:hidden mx-auto h-40 mb-6" />
-        <img src="/assets/logo-dark.svg" alt="OMSS Logo" className="hidden dark:block mx-auto h-40 mb-6" />
-        <h1 className="text-5xl lg:text-6xl font-bold text-zinc-900 dark:text-zinc-50 tracking-tight leading-tight">
+        <img src="/assets/logo-light.svg" alt="OMSS Logo" className="block dark:hidden mx-auto mb-3 h-img sm:h-36 lg:h-44" />
+        <img src="/assets/logo-dark.svg" alt="OMSS Logo" className="hidden dark:block mx-auto mb-3 h-img sm:h-36 lg:h-44" />
+        <h1 className="text-3xl sm:text-5xl lg:text-6xl font-bold text-zinc-900 dark:text-zinc-50 tracking-tight leading-tight">
             Developing the Future of
             <br />
-            <span className="omss-gradient-text">Standardized Media Streaming</span>
+            <span className="omss-gradient-text">Media Streaming</span>
         </h1>
-        <p className="mt-6 text-lg text-zinc-500 dark:text-zinc-400 max-w-2xl mx-auto leading-relaxed">
-            OMSS defines a unified API for streaming media backends — enabling any frontend to seamlessly integrate with any OMSS-compliant backend through standardized endpoints, schemas, and data
-            formats.
+        <p className="mt-6 text-base sm:text-lg text-zinc-500 dark:text-zinc-400 max-w-2xl mx-auto leading-relaxed">
+            OMSS defines a unified API for any media streaming system - enabling any frontend supporting OMSS to seamlessly integrate with any OMSS-compliant backend through standardized endpoints,
+            schemas, and data formats.
         </p>
         <div className="mt-10 flex flex-wrap gap-3 justify-center">
             <a
-                href="/quickstart"
-                className="omss-btn-primary inline-flex items-center gap-2 px-6 py-3 rounded-xl text-sm font-semibold text-white no-underline transition-all duration-200 hover:opacity-90 hover:shadow-lg hover:shadow-blue-500/30 hover:-translate-y-0.5"
+                href="/spec/explanation/introduction"
+                className="omss-btn-primary inline-flex items-center gap-2 px-6 py-3 rounded-xl text-sm font-semibold text-white no-underline transition-all duration-200 hover:opacity-90 hover:shadow-lg hover:shadow-blue-500/30 hover:-translate-y-0.5 w-full sm:w-auto justify-center"
             >
-                Get Started →
+                Get Started ➤
             </a>
             <a
-                href="/spec"
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl text-sm font-semibold text-zinc-700 dark:text-zinc-200 border border-zinc-300 dark:border-zinc-700 bg-white dark:bg-zinc-900 no-underline transition-all duration-200 hover:border-blue-500 dark:hover:border-blue-500"
+                href="/spec/latest/ref/introduction"
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl text-sm font-semibold text-zinc-700 dark:text-zinc-200 border border-zinc-300 dark:border-zinc-700 bg-white dark:bg-zinc-900 no-underline transition-all duration-200 hover:border-blue-500 dark:hover:border-blue-500 w-full sm:w-auto justify-center"
             >
-                View Specification
+                View latest Specification
             </a>
         </div>
     </div>
@@ -72,65 +45,131 @@ export const StatBadge = ({ value, label }) => (
 
 {/* ── Stats ── */}
 
-<div className="max-w-3xl mx-auto px-6 pb-16">
-    <div className="flex flex-wrap justify-center gap-12 py-8 border-y border-zinc-200 dark:border-zinc-800">
-        <StatBadge value="1" label="Open Standard" />
-        <StatBadge value="10k+" label="Endusers using OMSS" />
+<div className="max-w-3xl mx-auto px-4 sm:px-6 pb-4">
+    <div className="grid grid-cols-2 sm:flex sm:flex-wrap sm:justify-center gap-6 sm:gap-12 py-8 border-y border-zinc-200 dark:border-zinc-800">
+        <StatBadge value="10K+" label="End Users*" />
+        <StatBadge value="100%" label="TypeScript with ESM and CJS" />
         <StatBadge value="MIT" label="License" />
+        <StatBadge value="0" label="OMSS Core Dependencies" />
     </div>
+</div>
+
+<div className="max-w-3xl italic mx-auto px-4 sm:px-6 pb-20 text-center text-xs text-zinc-500 dark:text-zinc-400">
+    * Estimated number of end users across all known OMSS-compliant frontends and backends.
 </div>
 
 {/* ── Why OMSS ── */}
 
-<div className="max-w-5xl mx-auto px-6 pb-20">
+<div className="max-w-5xl mx-auto px-4 sm:px-6 pb-20">
     <div className="text-center mb-10">
         <h2 className="text-2xl font-bold text-zinc-900 dark:text-zinc-50 tracking-tight">Why OMSS?</h2>
-        <p className="mt-2 text-zinc-500 dark:text-zinc-400 text-sm">One standard. Every streaming platform.</p>
+        <p className="mt-2 text-zinc-500 dark:text-zinc-400 text-sm">One standard. Endless possibilities.</p>
     </div>
-    <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
         <FeatureCard icon="🔌" title="Universal Compatibility" description="Any OMSS-compliant frontend works with any OMSS-compliant backend — no custom glue code required." />
         <FeatureCard icon="📐" title="Strict Schema Design" description="Precisely defined data models and endpoint contracts eliminate ambiguity across implementations." />
         <FeatureCard icon="⚡" title="Production-Ready" description="Built for real-world media streaming workloads — live, VOD, adaptive bitrate, and beyond." />
         <FeatureCard icon="🌐" title="Open & Community-Driven" description="Governed openly on GitHub. Anyone can contribute, propose changes, or build compliant implementations." />
         <FeatureCard icon="🔒" title="Interoperability First" description="Swap backends without rewriting frontends. Swap frontends without renegotiating contracts." />
-        <FeatureCard icon="📦" title="Official SDKs" description="Typed client libraries for major languages to accelerate compliant implementation building." />
+        <FeatureCard icon="📦" title="Official SDKs" description="Typed backend and client libraries to accelerate compliant implementation building." />
     </div>
 </div>
 
 {/* ── Documentation Navigation ── */}
 
-<div className="max-w-5xl mx-auto px-6 pb-20">
+<div className="max-w-5xl mx-auto px-4 sm:px-6 pb-20">
     <div className="text-center mb-10">
         <h2 className="text-2xl font-bold text-zinc-900 dark:text-zinc-50 tracking-tight">Start Building</h2>
-        <p className="mt-2 text-zinc-500 dark:text-zinc-400 text-sm">Everything you need to adopt or implement OMSS.</p>
+        <p className="mt-2 text-zinc-500 dark:text-zinc-400 text-sm">Everything you need to understand, adopt, and implement OMSS.</p>
     </div>
-    <div className="grid sm:grid-cols-2 gap-4">
-        <NavCard title="Quickstart" description="Get from zero to a running OMSS-compliant integration in minutes." href="/quickstart" badge="Start here" />
-        <NavCard title="Specification" description="The full OMSS API specification — endpoints, schemas, and data formats." href="/spec" />
-        <NavCard title="SDK Reference" description="Official typed client libraries for TypeScript, Python, and more." href="/sdk" />
-        <NavCard title="Contributing" description="Help shape the standard — learn how to propose changes, report issues, and contribute." href="/contributing" />
+    <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <NavCard
+            title="What is OMSS exactly?"
+            description="Understand the fundamentals of the OMSS standard, what it offers and what makes it unique."
+            href="/spec/explanation/introduction"
+            badge="Start here"
+        />
+        <NavCard
+            title="Latest Specification"
+            description="View the latest version of the OMSS specification, including all endpoints, schemas, and data formats."
+            href="/spec/latest/ref/introduction"
+        />
+        <NavCard title="Libraries and SDKs" description="Official SDKs and libraries for building OMSS-compliant applications." badge="Docs Coming Soon" href="/core/v1.0/explanation/introduction" />
+        <NavCard
+            title="Contributing"
+            description="Help build the future of OMSS - learn how to propose changes, report issues, and contribute! (We are always hear new ideas!)"
+            target="_blank"
+            rel="noopener noreferrer"
+            href="/org/contributing"
+            badge="Docs Coming Soon"
+        />
     </div>
 </div>
 
 {/* ── Footer CTA ── */}
 
-<div className="max-w-3xl mx-auto px-6 pb-24 text-center">
-    <div className="omss-cta-card rounded-2xl p-10">
-        <h2 className="text-2xl font-bold text-white tracking-tight">Join the OMSS Ecosystem</h2>
-        <p className="mt-3 text-blue-100 text-sm leading-relaxed max-w-lg mx-auto">Build compliant backends. Ship interoperable frontends. Help define the standard that connects them.</p>
-        <div className="mt-8 flex flex-wrap gap-3 justify-center">
-            <a
-                href="https://github.com/omss-spec"
-                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-sm font-semibold bg-white text-blue-700 no-underline transition-all duration-200 hover:bg-blue-50"
-            >
-                GitHub Organization →
-            </a>
-            <a
-                href="/spec"
-                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-sm font-semibold bg-blue-500/20 text-white border border-white/20 no-underline transition-all duration-200 hover:bg-blue-500/30"
-            >
-                Read the Spec
-            </a>
-        </div>
+<div className="mx-auto">
+  <div className="omss-cta-card p-6 sm:p-8 md:p-10 text-center">
+
+    <h2 className="text-2xl sm:text-3xl font-bold text-white tracking-tight">
+      Join the OMSS Ecosystem
+    </h2>
+
+    <p className="mt-4 max-w-2xl mx-auto text-sm sm:text-base leading-relaxed text-blue-100">
+      Build compliant backends. Ship interoperable frontends. Help define the
+      open standard that connects them.
+    </p>
+
+    <div className="mt-8 flex flex-col sm:flex-row justify-center gap-3">
+      <a
+        href="https://github.com/omss-spec"
+        target="_blank"
+        rel="noopener noreferrer"
+        className="inline-flex items-center justify-center rounded-xl bg-white px-6 py-3 font-semibold text-blue-700 no-underline transition hover:bg-blue-50 w-full sm:w-auto"
+      >
+        GitHub Organization ➤
+      </a>
+
+      <a
+        href="/spec/latest/ref/introduction"
+        className="inline-flex items-center justify-center rounded-xl border border-white/20 bg-white/10 px-6 py-3 font-semibold text-white no-underline transition hover:bg-white/20 w-full sm:w-auto"
+      >
+        Read the Specification
+      </a>
     </div>
+
+    {/* Divider */}
+
+    <div className="my-10 h-px bg-white/10" />
+
+    <h3 className="text-lg sm:text-xl font-semibold text-white">
+      OMSS Registry
+    </h3>
+
+    <p className="mt-3 max-w-2xl mx-auto text-sm sm:text-base leading-relaxed text-blue-100">
+      Built an OMSS-compliant application? Add it to the registry so others can
+      discover interoperable implementations.
+    </p>
+
+    <div className="mt-8 flex flex-col sm:flex-row justify-center gap-3">
+      <a
+        href="https://github.com/omss-spec/omss-spec/blob/main/REGISTRY.md"
+        target="_blank"
+        rel="noopener noreferrer"
+        className="inline-flex items-center justify-center rounded-xl bg-white px-6 py-3 font-semibold text-blue-700 no-underline transition hover:bg-blue-50 w-full sm:w-auto"
+      >
+        View Registry ➤
+      </a>
+
+      <a
+        href="https://github.com/omss-spec/omss-spec/issues/new?template=registry_entry_request.yml"
+        target="_blank"
+        rel="noopener noreferrer"
+        className="inline-flex items-center justify-center rounded-xl border border-white/20 bg-white/10 px-6 py-3 font-semibold text-white no-underline transition hover:bg-white/20 w-full sm:w-auto"
+      >
+        Add Your Implementation ➤
+      </a>
+    </div>
+
+  </div>
 </div>
