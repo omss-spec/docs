@@ -1,0 +1,36 @@
+---
+title: Why OMSS?
+description: The main features and benefits of using the Open Media Streaming Standard
+---
+
+## A shared language for streaming backends
+
+OMSS gives streaming backends and frontends a common contract. Instead of every backend exposing a different shape, naming scheme, or workflow, OMSS defines a unified REST API so one frontend can integrate with multiple backends in a consistent way.
+
+## Interoperability by default
+
+The biggest benefit of OMSS is interoperability. A frontend built for OMSS does not need custom integration logic for every backend, and a backend that follows OMSS can work with any OMSS-aware client. That reduces lock-in and makes the ecosystem more portable.
+
+## Cleaner frontend architecture
+
+OMSS keeps responsibilities separated. Frontends can use TMDB for metadata such as titles, posters, descriptions, and ratings, while OMSS backends focus on what they are best at: returning streaming sources and subtitles for a given media identifier.
+
+## Built for messy real-world data
+
+Streaming backends often depend on upstream providers that return incomplete, inconsistent, or short-lived data. OMSS is designed around that reality, with standardized source responses that account for missing metadata, multiple formats, subtitles, varying quality levels, expiring URLs, and browser limitations.
+
+## Easier backend swapping
+
+When the API contract stays the same, replacing or adding a backend becomes much easier. Teams can experiment with new providers, run multiple backends, or migrate infrastructure over time without forcing a frontend rewrite.
+
+## Better developer experience
+
+OMSS helps developers spend less time reverse-engineering backend behavior and more time building features. A standardized response format, predictable endpoints, and clear error handling make integrations easier to implement, test, and maintain.
+
+## More resilient clients
+
+Because OMSS standardizes how success responses, errors, diagnostics, and provider data are exposed, clients can handle edge cases more gracefully. This makes frontend behavior more reliable even when upstream providers are inconsistent or partially failing.
+
+## An open ecosystem
+
+OMSS is an open specification intended to support a broader ecosystem of compatible backends, frontends, tools, and SDKs. That openness makes it easier for implementations to share conventions, documentation, and reusable components instead of reinventing the same patterns repeatedly.
