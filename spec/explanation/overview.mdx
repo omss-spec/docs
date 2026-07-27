@@ -3,20 +3,20 @@ title: OMSS Overview
 description: A high-level overview of how OMSS works, its endpoints, and core concepts
 ---
 
-## How OMSS Works
+## How OMSS Works (in v1.1)
 
 An OMSS-compliant backend exposes a small set of HTTP endpoints. A frontend application queries these endpoints with a TMDB ID (and optionally a platform and provider), and receives back a standardized list of streaming sources and subtitles.
 
 ```mermaid
 sequenceDiagram
-    participant Frontend
+    participant Frontend as OMSS Frontend
     participant Backend as OMSS Backend
-    participant Providers as Providers
+    participant Providers
 
     Frontend->>Backend: GET /v1/movies/{tmdbId}
     activate Backend
 
-    Backend->>Providers: Request providers (out of scope)
+    Backend->>Providers: Request providers<br/>(out of scope)
     activate Providers
     Providers-->>Backend: Sources + subtitles
     deactivate Providers
@@ -60,6 +60,10 @@ Every successful source/subtitle response follows this structure:
 ```
 
 The `diagnostics` array contains non-fatal warnings about scraping issues (e.g., a provider failed partially) and does not prevent the response from being usable.
+
+<Card title="Read the Specification" icon="file-code" href="/spec/latest/ref/introduction" cta="Read the Spec" horizontal arrow>
+    Read the full specification in the reference tab for details on endpoints, schemas, and error handling.
+</Card>
 
 ## Versioning
 

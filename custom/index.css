@@ -34,3 +34,8 @@
 .h-img {
     height: 10rem;
 }
+
+html[data-current-path='/'] #content {
+    /*moved up by h-20*/
+    margin-top: -4.3rem;
+}

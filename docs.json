@@ -146,27 +146,162 @@
             {
                 "product": "OMSS Core",
                 "icon": "server",
-                "versions": [
+                "tabs": [
                     {
-                        "version": "v1.0",
-                        "tabs": [
+                        "tab": "Explanation",
+                        "icon": "lightbulb",
+                        "pages": [
                             {
-                                "tab": "Reference",
-                                "icon": "book-open",
+                                "group": "Overview",
+                                "icon": "rocket",
+                                "expanded": true,
+                                "pages": ["core/explanation/introduction", "core/explanation/architecture", "core/explanation/omss-id", "core/explanation/glossary"]
+                            },
+                            {
+                                "group": "Ecosystem",
+                                "icon": "package",
+                                "expanded": true,
+                                "pages": ["core/explanation/ecosystem/reserved-namespaces", "core/explanation/ecosystem/official-plugins", "core/explanation/ecosystem/official-resolvers"]
+                            }
+                        ]
+                    },
+                    {
+                        "tab": "How-To Guides",
+                        "icon": "book-open",
+                        "pages": [
+                            {
+                                "group": "Plugins",
+                                "icon": "plug",
+                                "expanded": true,
+                                "pages": ["core/how-to/register-a-plugin", "core/how-to/write-a-plugin"]
+                            },
+                            {
+                                "group": "Providers",
+                                "icon": "database",
+                                "expanded": true,
+                                "pages": ["core/how-to/create-a-provider", "core/how-to/configure-provider-priority"]
+                            },
+                            {
+                                "group": "Resolvers",
+                                "icon": "search",
+                                "expanded": true,
+                                "pages": ["core/how-to/create-a-resolver", "core/how-to/use-tmdb-resolver"]
+                            },
+                            {
+                                "group": "Extractors",
+                                "icon": "scissors",
+                                "expanded": true,
+                                "pages": ["core/how-to/create-an-extractor"]
+                            },
+                            {
+                                "group": "Hooks",
+                                "icon": "webhook",
+                                "expanded": true,
+                                "pages": ["core/how-to/use-lifecycle-hooks"]
+                            },
+                            {
+                                "group": "Contributing",
+                                "icon": "users",
+                                "expanded": true,
+                                "pages": ["core/how-to/contributing", "core/how-to/security"]
+                            }
+                        ]
+                    },
+                    {
+                        "tab": "Auto Generated SDK",
+                        "sdk": {
+                            "format": "typedoc",
+                            "source": "https://raw.githubusercontent.com/omss-spec/core/refs/heads/dev/typedoc.json",
+                            "directory": "sdk-artifacts"
+                        }
+                    },
+                    {
+                        "tab": "Reference",
+                        "icon": "code",
+                        "pages": [
+                            {
+                                "group": "Server",
+                                "icon": "server",
+                                "expanded": true,
+                                "pages": ["core/reference/omss-server", "core/reference/configuration"]
+                            },
+                            {
+                                "group": "Plugins",
+                                "icon": "plug",
+                                "expanded": true,
+                                "pages": ["core/reference/plugin-registry", "core/reference/plugin-service", "core/reference/plugin-types"]
+                            },
+                            {
+                                "group": "Providers",
+                                "icon": "database",
+                                "expanded": true,
                                 "pages": [
-                                    {
-                                        "group": "Intro",
-                                        "icon": "sparkles",
-                                        "expanded": true,
-                                        "pages": ["core/v1.0/ref/introduction", "core/v1.0/ref/spec"]
-                                    },
-                                    {
-                                        "group": "Health",
-                                        "icon": "heart-pulse",
-                                        "expanded": true,
-                                        "pages": ["core/v1.0/ref/health/home-endpoint", "core/v1.0/ref/health/api-version-endpoint", "core/v1.0/ref/health/health-status-endpoint"]
-                                    }
+                                    "core/reference/base-provider",
+                                    "core/reference/provider-registry",
+                                    "core/reference/provider-service",
+                                    "core/reference/provider-result-emitter",
+                                    "core/reference/provider-types"
                                 ]
+                            },
+                            {
+                                "group": "Resolvers",
+                                "icon": "search",
+                                "expanded": true,
+                                "pages": ["core/reference/base-resolver", "core/reference/resolver-types", "core/reference/resolver-utils"]
+                            },
+                            {
+                                "group": "Extractors",
+                                "icon": "scissors",
+                                "expanded": true,
+                                "pages": ["core/reference/extractor-registry", "core/reference/extractor-service", "core/reference/extractor-types"]
+                            },
+                            {
+                                "group": "Hooks",
+                                "icon": "webhook",
+                                "expanded": true,
+                                "pages": ["core/reference/hook-registry", "core/reference/hook-service", "core/reference/hook-types"]
+                            },
+                            {
+                                "group": "Source Pipeline",
+                                "icon": "workflow",
+                                "expanded": true,
+                                "pages": ["core/reference/source-core", "core/reference/source-service", "core/reference/source-types"]
+                            },
+                            {
+                                "group": "Utilities",
+                                "icon": "wrench",
+                                "expanded": true,
+                                "pages": ["core/reference/middleware-types", "core/reference/utility-types"]
+                            }
+                        ]
+                    },
+                    {
+                        "tab": "Changelog",
+                        "icon": "history",
+                        "pages": [
+                            {
+                                "group": "Version History",
+                                "icon": "tag",
+                                "expanded": true,
+                                "pages": ["core/changelog"]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "product": "Open Media Streaming Foundation",
+                "icon": "users",
+                "tabs": [
+                    {
+                        "tab": "About OMSF",
+                        "icon": "info",
+                        "pages": [
+                            {
+                                "group": "OMSF Overview",
+                                "icon": "users",
+                                "expanded": true,
+                                "pages": ["organization/about", "organization/contributors", "organization/contributing"]
                             }
                         ]
                     }
@@ -223,7 +358,7 @@
     "banner": {
         "content": "Warning: This documentation is a WIP.",
         "type": "warning",
-        "dismissible": false
+        "dismissible": true
     },
     "seo": {
         "metatags": {

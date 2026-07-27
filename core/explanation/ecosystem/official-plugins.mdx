@@ -1,0 +1,37 @@
+---
+title: 'Plugins'
+description: 'Browse the official and community plugins for OMSS Core.'
+mode: wide
+---
+
+import { PluginList } from '../../../snippets/PluginList.jsx';
+
+- There are currently no official or community plugins, but we're working on it!
+- **Core plugins** are maintained by the OMSS Core team, and we do our best to keep them up to date.
+- **Community plugins** are reviewed to ensure they follow OMSS Core best practices when they are added to this list. However, we cannot guarantee their long-term maintenance.
+- Can't find the plugin you're looking for? Learn how to create your own plugin.
+- Have you created a plugin? Learn how to submit it for inclusion in the Community Plugins section.
+
+## Core Plugins
+
+export const corePlugins = [
+    {
+        name: 'Test Plugin',
+        description: 'A simple test plugin.',
+        link: 'https://github.com/omss-spec/test-plugin',
+    },
+];
+
+<PluginList plugins={corePlugins} />
+
+## Community Plugins
+
+export const communityPlugins = [
+    {
+        name: 'Test Plugin',
+        description: 'A simple test plugin.',
+        link: 'https://github.com/omss-spec/test-plugin',
+    },
+];
+
+<PluginList plugins={communityPlugins} />
