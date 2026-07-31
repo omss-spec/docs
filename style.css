@@ -30,3 +30,27 @@
     -webkit-backdrop-filter: blur(10px);
     backdrop-filter: blur(10px);
 }
+
+button[data-testid='consent-banner-reject-button'] {
+    background-color: rgb(var(--primary-dark)) !important;
+    color: #fff !important;
+    border: none !important;
+}
+
+button[data-testid='consent-banner-reject-button']:hover {
+    background-color: rgb(var(--primary-dark)) !important;
+    opacity: 0.9;
+}
+
+/* Accept All -> make it look like the ghost button */
+button[data-testid='consent-banner-accept-button'] {
+    background: transparent !important;
+    color: #4b5563 !important;
+    border: none !important;
+}
+
+button[data-testid='consent-banner-accept-button']:hover {
+    background: transparent !important;
+    color: #111827 !important;
+    opacity: 1 !important;
+}

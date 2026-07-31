@@ -208,14 +208,6 @@
                         ]
                     },
                     {
-                        "tab": "Auto Generated SDK",
-                        "sdk": {
-                            "format": "typedoc",
-                            "source": "https://raw.githubusercontent.com/omss-spec/core/refs/heads/dev/typedoc.json",
-                            "directory": "sdk-artifacts"
-                        }
-                    },
-                    {
                         "tab": "Reference",
                         "icon": "code",
                         "pages": [
