@@ -155,13 +155,19 @@
                                 "group": "Overview",
                                 "icon": "rocket",
                                 "expanded": true,
-                                "pages": ["core/explanation/introduction", "core/explanation/architecture", "core/explanation/omss-id", "core/explanation/glossary"]
+                                "pages": ["core/explanation/introduction", "core/explanation/architecture", "core/explanation/omss-id"]
                             },
                             {
                                 "group": "Ecosystem",
                                 "icon": "package",
                                 "expanded": true,
                                 "pages": ["core/explanation/ecosystem/reserved-namespaces", "core/explanation/ecosystem/official-plugins", "core/explanation/ecosystem/official-resolvers"]
+                            },
+                            {
+                                "group": "Miscellaneous",
+                                "icon": "file-text",
+                                "expanded": true,
+                                "pages": ["core/misc/glossary"]
                             }
                         ]
                     },
