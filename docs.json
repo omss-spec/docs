@@ -176,6 +176,12 @@
                         "icon": "book-open",
                         "pages": [
                             {
+                                "group": "Getting Started",
+                                "icon": "rocket",
+                                "expanded": true,
+                                "pages": ["core/how-to/install-core", "core/how-to/run-core"]
+                            },
+                            {
                                 "group": "Plugins",
                                 "icon": "plug",
                                 "expanded": true,
